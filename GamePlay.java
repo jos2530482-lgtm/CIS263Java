@@ -63,6 +63,7 @@ public class GamePlay {
             player.addCard(deck.dealCard());
         }
     }
+    // method to throw custom exception if player has already stayed or busted
     public void hit(Players player) throws Invalid {
         if (player.hasStayed()) {
             throw new Invalid("You already stayed!");
