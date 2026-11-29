@@ -8,11 +8,13 @@ public class Players {
     private boolean stayed;
     private boolean busted;
 
+    // Overloaded constructor for Players class
     public Players(String name) {
         this.name = name;
         this.cash = 100.0;
         this.hand = new ArrayList<>();
     }
+    // Overloaded constructor for Players class
     public Players(String name, double cash) {
         this.name = name;
         this.cash = cash;

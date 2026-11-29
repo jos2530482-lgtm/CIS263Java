@@ -1,3 +1,4 @@
+// Parent class for NumberCard, FaceCard, and AceCard classes
 public class Card {
 
     private String rank;

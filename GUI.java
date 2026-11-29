@@ -14,7 +14,7 @@ public class GUI extends JFrame {
 
         game = new GamePlay();
 
-        // JFrame window.
+        // Layout managers with a JFrame
         setTitle(" Twenty One ");
         setSize(800, 600);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -27,7 +27,7 @@ public class GUI extends JFrame {
         playerPanel = new JPanel();
         playerPanel.setLayout(new GridLayout(0, 1));
         add(playerPanel, BorderLayout.NORTH);
-
+        // Uses a JPanel
         // center panel for cards and messages
         JPanel centerPanel = new JPanel();
         centerPanel.setLayout(new BorderLayout());
@@ -35,7 +35,8 @@ public class GUI extends JFrame {
         cardPanel = new JPanel();
         cardPanel.setLayout(new FlowLayout(FlowLayout.CENTER, 30, 20));
         centerPanel.add(cardPanel, BorderLayout.CENTER);
-        // display game messages
+
+        // display game messages using a JLabel
         messageLabel = new JLabel("Ready to play 21?");
         messageLabel.setHorizontalAlignment(JLabel.CENTER);
         messageLabel.setFont(new Font("Arial", Font.PLAIN,22));
@@ -51,7 +52,7 @@ public class GUI extends JFrame {
         buttonPanel.add(hitButton);
         hitButton.addActionListener(e -> hitCard());
 
-        // button to stay
+        // Uses a JButton to stay
         JButton stayButton = new JButton("Stay");
         stayButton.addActionListener(e -> stayTurn());
         buttonPanel.add(stayButton);
@@ -66,6 +67,7 @@ public class GUI extends JFrame {
         + game.getCurrentPlayer().getHandTotal() + ", hit or stay?");
         setVisible(true);
     }
+    // uses a JOptionPane to get the number of players and their names
     private void getPlayers() {
         String input = JOptionPane.showInputDialog(this, "How many players?");
         int numberOfPlayers = Integer.parseInt(input);
@@ -105,6 +107,7 @@ public class GUI extends JFrame {
         cardPanel.revalidate();
         cardPanel.repaint();
     }
+    // method that handles custom exception from GamePlay.java hit() method.
     private void hitCard() {
         Players player = game.getCurrentPlayer();
         try {
