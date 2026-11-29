@@ -1,0 +1,11 @@
+The point of the game is to be the closest to 21. Each player starts out 
+with $100. The amount to be wagered per game is established at the start 
+of each game and all players wager the same amount into the pot. The game
+starts with each player automatically being dealt two cards. The player
+has the option to hit meaning obtain another card or stay. If the player
+goes over 21 they automatically lose. If two or more players either hit 21
+or tie, then the pot is distributed evenly amongst them. The option to play
+again is available but if a player cannot pay into the pot due to being
+short of funds then the game must be cancelled. Number cards obviously count
+as their face value. Jack, Queen and King each count as 10. Ace counts as
+11 unless player is over 21 then the ace automatically converts to a 1.
